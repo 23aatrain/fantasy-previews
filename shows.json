@@ -8,5 +8,7 @@
   {"league": "$kullz FF", "week": 12, "path": "kullz/week-12-recap/", "theme": "recap"},
   {"league": "Boy Men Feet Balls", "week": 12, "path": "bmfb/week-12-recap/", "theme": "recap"},
   {"league": "$kullz FF", "week": 13, "path": "kullz/week-13/", "theme": "Vegas fight night"},
-  {"league": "Boy Men Feet Balls", "week": 13, "path": "bmfb/week-13/", "theme": "Vegas fight night"}
+  {"league": "Boy Men Feet Balls", "week": 13, "path": "bmfb/week-13/", "theme": "Vegas fight night"},
+  {"league": "$kullz FF", "week": 13, "path": "kullz/week-13-recap/", "theme": "recap"},
+  {"league": "Boy Men Feet Balls", "week": 13, "path": "bmfb/week-13-recap/", "theme": "recap"}
 ]

@@ -16,5 +16,7 @@
   {"league": "$kullz FF", "week": 14, "path": "kullz/week-14-recap/", "theme": "recap"},
   {"league": "Boy Men Feet Balls", "week": 14, "path": "bmfb/week-14-recap/", "theme": "recap"},
   {"league": "$kullz FF", "week": 15, "path": "kullz/week-15/", "theme": "holiday"},
-  {"league": "Boy Men Feet Balls", "week": 15, "path": "bmfb/week-15/", "theme": "holiday"}
+  {"league": "Boy Men Feet Balls", "week": 15, "path": "bmfb/week-15/", "theme": "holiday"},
+  {"league": "$kullz FF", "week": 15, "path": "kullz/week-15-recap/", "theme": "recap"},
+  {"league": "Boy Men Feet Balls", "week": 15, "path": "bmfb/week-15-recap/", "theme": "recap"}
 ]
